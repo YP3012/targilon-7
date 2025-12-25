@@ -1,0 +1,25 @@
+{
+  "name": "targilon-7",
+  "version": "1.0.0",
+  "description": "1 and 4 are sync so run immediately.\r Promise.then is a microtask runs after sync finishes.\r setTimeout is a macrotask runs after microtasks.",
+  "main": "example1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YP3012/targilon-7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/YP3012/targilon-7/issues"
+  },
+  "homepage": "https://github.com/YP3012/targilon-7#readme",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1"
+  }
+}
